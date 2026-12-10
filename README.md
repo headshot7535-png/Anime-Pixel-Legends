@@ -16,3 +16,5 @@ A farm that plays the game for you and picks what pays the most, using the game'
 The big gem spends start **off**: gem summons, big Mythic bids, the VIP voucher and Secret hero copies. Switch them on in the Farm tab if you want them. Your settings are saved per account.
 
 Never uses Robux or paid gems.
+
+**Discord:** https://discord.gg/d4hjzKpHYa (bug reports, ideas, updates). The farm's Home tab has a Join the Discord button too.
